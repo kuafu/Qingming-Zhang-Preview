@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21251e"><title>虹桥渡口 · 汴河行记</title>
+  <script type="module" crossorigin src="./assets/index-BRbr8X7j.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DmIIb99G.css">
+</head><body>
+<main id="stage">
+ <div id="scene" aria-label="虹桥与降桅漕船三维场景"></div>
+ <header>
+  <div class="mast">
+   <a href="../explore/" aria-label="返回六区漫游"><span>←</span> 六区漫游</a>
+   <div class="title"><span class="seal" aria-hidden="true">汴</span><h1>虹桥渡口</h1></div>
+   <small>张择端《清明上河图》<span> · </span>独立技术预览</small>
+  </div>
+  <nav aria-label="视角">
+    <button data-view="river" aria-pressed="true">河上</button><button data-view="quay">水台</button><button data-view="arch">拱下</button><button data-view="walk">步行过桥</button>
+  </nav>
+ </header>
+ <section id="pedestrian" hidden aria-label="桥上步行">
+  <div class="scale"><span>西岸</span><div class="line"><i id="point"></i></div><span>东岸</span></div>
+  <div class="readout"><span id="distance">0 / 36 米</span><button id="reverse">转身</button><button id="align">看前方</button></div>
+ </section>
+ <section class="lower">
+  <div class="panel transport">
+   <div class="row"><b>降桅过桥</b><span id="position">入孔前</span><time id="time">00:00 / 00:16</time></div>
+   <div class="controls">
+    <button id="play" aria-label="播放或暂停">暂停</button>
+    <input id="timeline" type="range" min="0" max="16" step=".01" value="0" aria-label="漕船通过时间，单位秒">
+    <button id="follow" aria-pressed="false">跟船</button>
+   </div>
+  </div>
+  <div class="panel foot">
+   <div id="rest"><button id="start">从西岸出发 <span>→</span></button></div>
+   <div id="keys" hidden>
+    <button data-key="KeyA" aria-label="横移向左">←</button><button data-key="KeyW" aria-label="前进">↑</button><button data-key="KeyS" aria-label="后退">↓</button><button data-key="KeyD" aria-label="横移向右">→</button>
+   </div>
+   <div id="guide">拖动环顾 · 拖动时间轴看船过桥</div>
+  </div>
+ </section>
+ <p id="note">仅开放 36 米桥道，岸边不能自由行走。<span>三维推演，不是电影成片。</span></p>
+ <div id="status" role="status">正在载入桥与漕船…</div>
+ <noscript>请启用 JavaScript 后重试。</noscript>
+</main></body></html>
