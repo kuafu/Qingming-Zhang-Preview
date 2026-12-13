@@ -3,8 +3,8 @@
   "artifacts": [
     {
       "name": "index.html",
-      "bytes": 1625,
-      "sha256": "ac9d15decc7c0ea059d645cfb9a4d04b514f01c16e2aea8d324d5669d352a60a"
+      "bytes": 1944,
+      "sha256": "bc64a7e3d000381d7822c943f23efcdfbb99e06bfa5923d6ba4ef5860c6ff443"
     },
     {
       "name": ".nojekyll",
@@ -21,5 +21,15 @@
       "bytes": 245525,
       "sha256": "5b20808079bd447013a47d26472f07940d2ad32094d811c44a7236eddc409928"
     }
-  ]
+  ],
+  "interactive": {
+    "url": "explore/",
+    "areas": [
+      "bridge",
+      "gate",
+      "creek"
+    ],
+    "mode": "realtime free exploration",
+    "compiledOnly": true
+  }
 }
