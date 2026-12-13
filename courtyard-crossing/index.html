@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#262b27">
+  <title>院后过桥 · 汴河行记</title>
+  <script type="module" crossorigin src="./assets/index-CTAef4Jl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-LD14syKP.css">
+</head>
+<body>
+<main>
+  <div id="scene" aria-label="城外铺后至平木桥对岸的三维步行场景"></div>
+  <header>
+    <div class="title"><span class="seal" aria-hidden="true">汴</span>
+      <div><h1>院后过桥</h1><p>张择端《清明上河图》 · 三维试走</p></div>
+    </div>
+    <a href="../explore/" aria-label="返回漫游入口"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></svg>漫游入口</a>
+  </header>
+  <footer>
+    <section class="course" aria-label="步行进度">
+      <div class="readout"><strong id="place">瓦铺后巷</strong><span id="distance"></span></div>
+      <div class="track" role="progressbar" aria-label="过桥路程" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="line"></i></div>
+      <p id="hint" aria-live="polite">从铺后巷走过低平木桥 · 仅局部试走</p>
+    </section>
+    <section class="pad" aria-label="步行与视角">
+      <div class="buttons">
+        <button id="reverse" aria-label="原地转身"><svg viewBox="0 0 24 24"><path d="M5 20v-9a7 7 0 0 1 14 0v5m-5-5 5 5 5-5"/></svg>转身</button>
+        <button id="align" aria-label="看向路的前方">看前方</button>
+        <button data-key="KeyS" aria-label="按住后退"><svg viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></button>
+        <button data-key="KeyW" aria-label="按住前进"><svg viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></button>
+      </div>
+      <p><span class="keyboard">W / S 进退 · A / D 横移 · </span><span class="touch">按住箭头进退 · </span>拖动环顾</p>
+    </section>
+  </footer>
+  <div id="loading" role="status">正在载入小桥…</div>
+  <noscript>请启用 JavaScript 和 WebGL 2 后重试。</noscript>
+</main>
+</body>
+</html>
