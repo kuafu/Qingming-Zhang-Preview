@@ -1,0 +1,25 @@
+{
+  "milestone": "01｜虹桥下的漕船",
+  "artifacts": [
+    {
+      "name": "index.html",
+      "bytes": 1625,
+      "sha256": "ac9d15decc7c0ea059d645cfb9a4d04b514f01c16e2aea8d324d5669d352a60a"
+    },
+    {
+      "name": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "hongqiao-preview.mp4",
+      "bytes": 567800,
+      "sha256": "763f44d4b2ab004664e78fed3764c3ad1d43ac1ec651342caec08711fe212e98"
+    },
+    {
+      "name": "poster.png",
+      "bytes": 245525,
+      "sha256": "5b20808079bd447013a47d26472f07940d2ad32094d811c44a7236eddc409928"
+    }
+  ]
+}
